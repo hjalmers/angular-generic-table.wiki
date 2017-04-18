@@ -27,7 +27,7 @@ import { ColumnSettingsModule } from '@angular-generic-table/column-settings';
 export class AppModule { }
 ```
 
-Let's use the `ColumnSettingsComponent `in our `AppComponent` (we only need to alter the html).
+Let's use the `ColumnSettingsComponent `in our `AppComponent` by wrapping the table inside our `<gt-column-settings>`-element (we only need to alter the html).
 
 ### App Component html
 ```Html
