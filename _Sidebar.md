@@ -1,4 +1,4 @@
-**Core**
+### Core
 1. [Installation and usage](https://github.com/hjalmers/angular-generic-table/wiki/Installation-and-usage)
 2. [Configuration](https://github.com/hjalmers/angular-generic-table/wiki/Configuration)
 3. [Inputs](https://github.com/hjalmers/angular-generic-table/wiki/Inputs)
@@ -9,4 +9,4 @@
 8. [Pagination](https://github.com/hjalmers/angular-generic-table/wiki/Pagination)
 9. [Table info](https://github.com/hjalmers/angular-generic-table/wiki/Table-info)
 
-**Column settings**
+### Column settings
