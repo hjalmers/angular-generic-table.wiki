@@ -18,7 +18,7 @@ Each column must have it's own settings object that can have the following prope
 | visible     | boolean | should column be visible                                                                          | true           | (OPTIONAL) |
 | enabled     | boolean | should column be enabled, if not enabled a user shouldn't be able to toggle visibility for column | true           | (OPTIONAL) |
 | sort        | string  | "enable", "asc" or "desc" use "disable" to disable sorting                                        | 'enable'       | (OPTIONAL) |
-| sortOrder   | number  | initial sort order                                                                                | order in array | (OPTIONAL) |
+| sortOrder   | number  | initial sort order (table supports sorting on multiple columns)                                                                                | order in array | (OPTIONAL) |
 | columnOrder | number  | initial column order                                                                              | order in array | (OPTIONAL) |
 | export      | boolean | should column be included when exporting to CSV                                                   | true           | (OPTIONAL) |
 | search      | boolean | should column be included when using global search                                                | true           | (OPTIONAL) |
