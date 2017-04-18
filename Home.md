@@ -5,7 +5,7 @@ Welcome to the angular-generic-table wiki!
 `core` and `column-settings`.
 
 ### Core
-Contains the core features you'd expect from a table component such as sorting, filtering, pagination, export to CSV, expand/collapse rows, select/deselect rows, table search etc.
+Contains the core features you'd expect from a table component such as sorting, filtering, pagination, export to CSV, expand/collapse rows, select/deselect rows, support for lazy load, table search etc.
 
 1. [Installation and usage](https://github.com/hjalmers/angular-generic-table/wiki/Installation-and-usage)
 2. [Configuration](https://github.com/hjalmers/angular-generic-table/wiki/Configuration)
