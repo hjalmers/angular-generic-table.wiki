@@ -6,7 +6,7 @@ Pass data, settings and configuration to the table and override default values u
 | gtFields          | array     | used for passing field definitions                                                     |            |
 | gtData            | array     | used for passing data                                                                  |            |
 | gtClasses         | string    | used for adding classes to table element                                               | (OPTIONAL) |
-| gtTexts           | object    | use to override default texts ([see default texts](https://github.com/hjalmers/angular-generic-table/wiki/texts))                                                          | (OPTIONAL) |
+| gtTexts           | object    | use to override default texts ([see default texts](https://github.com/hjalmers/angular-generic-table/wiki/Change-texts))                                                          | (OPTIONAL) |
 | gtOptions         | object    | use to override default table options ([see available options](https://github.com/hjalmers/angular-generic-table/wiki/Options))                    | (OPTIONAL) |
 | gtInfo            | object    | used for passing record info to table (lazy loading only)                              | (OPTIONAL) |
 | gtRowComponent    | component | used for passing expanding row component to table                                      | (OPTIONAL) |
