@@ -1,1 +1,1 @@
-1. [Installation]()
+1. [Installation](https://github.com/hjalmers/angular-generic-table/wiki/Installation-and-basic-usage)
