@@ -1,1 +1,25 @@
 Welcome to the angular-generic-table wiki!
+
+This table currently features two modules:
+
+`core` and `column-settings`.
+
+### Core
+Contains the core features you'd expect from a table component such as sorting, filtering, export to CSV, expand/collapse rows, select/deselect rows, table search etc.
+
+1. [Installation and usage](https://github.com/hjalmers/angular-generic-table/wiki/Installation-and-usage)
+2. [Configuration](https://github.com/hjalmers/angular-generic-table/wiki/Configuration)
+3. [Inputs](https://github.com/hjalmers/angular-generic-table/wiki/Inputs)
+4. [Options](https://github.com/hjalmers/angular-generic-table/wiki/Options)
+5. [Change texts](https://github.com/hjalmers/angular-generic-table/wiki/Change-texts)
+6. [Functions](https://github.com/hjalmers/angular-generic-table/wiki/Functions)
+7. [Events](https://github.com/hjalmers/angular-generic-table/wiki/Events)
+8. [Pagination](https://github.com/hjalmers/angular-generic-table/wiki/Pagination)
+9. [Table info](https://github.com/hjalmers/angular-generic-table/wiki/Table-info)
+9. [Control columns](https://github.com/hjalmers/angular-generic-table/wiki/Control-columns)
+
+### Column settings
+A simple yet powerful component which lets users decide which columns to display and in what order.
+
+1. [Installation and usage](https://github.com/hjalmers/angular-generic-table/wiki/Installation-and-basic-usage)
+2. [Customize](https://github.com/hjalmers/angular-generic-table/wiki/Customize-column-settings-component)
