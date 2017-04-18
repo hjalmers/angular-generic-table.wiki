@@ -1,4 +1,3 @@
-## Table attributes/inputs
 To pass data, settings and configuration to the table using the following inputs:
 
 | Attribute         | Type      | Usage                                                                                  |            |
