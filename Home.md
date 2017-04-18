@@ -1,6 +1,6 @@
 Welcome to the angular-generic-table wiki!
 
-This table currently features two modules:
+@angular-generic-table currently features two modules:
 
 `core` and `column-settings`.
 
