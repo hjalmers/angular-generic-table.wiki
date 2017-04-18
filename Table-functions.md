@@ -1,0 +1,16 @@
+## Table functions
+
+| Name            | Description                                                                                             | Usage
+|:----------------|:--------------------------------------------------------------------------------------------------------|:---------------------------------------------|
+| exportCSV       | See 'Export to CSV' section below                                                                       | `myTable.exportCSV('custom-file-name')`      |
+| gtApplyFilter   | Filter table data, [see example](https://hjalmers.github.io/angular-generic-table/examples)             | `myTable.gtApplyFilter(object with filters)` |
+| gtClearFilter   | Clear filters, [see example](https://hjalmers.github.io/angular-generic-table/examples)                 | `myTable.gtClearFilter()`                    |
+| gtSearch        | See 'Global table search and highlight' section below                                                   | `myTable.gtSearch(search string)`            |
+| changeRowLength | Change number of visible rows, [see example](https://hjalmers.github.io/angular-generic-table/examples) | `myTable.changeRowLength(number of rows)`    |
+| nextPage        | Go to next page                                                                                         | `myTable.nextPage()`                         |
+| previousPage    | Go to previous                                                                                          | `myTable.previousPage()`                     |
+| goToPage        | Go to specific page (pass page number)                                                                  | `myTable.goToPage()`                         |
+| selectAllRows   | Select all rows                                                                                         | `myTable.selectAllRows()`                    |
+| deselectAllRows | Deselect all rows                                                                                       | `myTable.deselectAllRows()`                  |
+| expandAllRows   | Expand all rows                                                                                         | `myTable.expandAllRows()`                    |
+| collapseAllRows | Collapse all rows                                                                                       | `myTable.collapseAllRows()`                  |
