@@ -85,3 +85,6 @@ The data for each row needs to be stored in an object where each key in the obje
   "third_column":"third column"
 }]
 ```
+
+### Pass config using inputs
+Read more about available inputs [here](https://github.com/hjalmers/angular-generic-table/wiki/Inputs)
