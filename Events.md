@@ -1,12 +1,11 @@
-## Table events
 The table emits events using `gtEvent`, the events are passed in an object which looks like this:
-```TypeScript
+```JSON
 {
-  name:'gt-sorting-applied',
-  value: 'passed data...'
+  "name":"gt-sorting-applied",
+  "value": "passed data..."
 }
 ```
-Currently the table emits the following events:
+**Currently the table emits the following events:**
 
 | Name                  | Trigger                                                | Data passed with event                                                             |
 |:----------------------|:-------------------------------------------------------|:-----------------------------------------------------------------------------------|
@@ -26,7 +25,7 @@ Currently the table emits the following events:
 | gt-row-collapse-all   | collapseAllRows function                               | row state ex. {changedRow: row object, expandedRows: array with expanded rows}     |
 
 
-**Usage:**
+### Usage
 
 ```Html
 <generic-table ... (gtEvent)="trigger($event)"></generic-table>
