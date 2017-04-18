@@ -10,3 +10,6 @@
 9. [Table info](https://github.com/hjalmers/angular-generic-table/wiki/Table-info)
 
 ### Column settings
+1. [Installation and usage](https://github.com/hjalmers/angular-generic-table/wiki/Installation-and-basic-usage)
+2. [Customize](https://github.com/hjalmers/angular-generic-table/wiki/Customize)
+
