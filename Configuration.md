@@ -1,11 +1,13 @@
-In order for generic tables to render the data in a table, we need to create a configuration object like this:
-```JSON
-config = {
-  "settings":[],
-  "fields":[],
-  "data":[]
+To render the data in a table, we need to create a configuration object like this, were `rowData `is our interface for the data available in our row.
+
+```Typescript
+config: GtConfig<rowData> = {
+  "settings":[], // An array of settings
+  "fields":[], // An array of fields
+  "data":[] // An array with row data
 }
 ```
+
 
 ### Settings array
 Each column must have it's own settings object that can have the following properties:
@@ -49,7 +51,7 @@ Each column must also have it's own field definition object that can have the fo
 | value      | function(row) | custom function for data manipulation/creation ex. combine first name and last name into a new column                                                                                                                                                                             | (OPTIONAL) |
 | sort       | function(row) | custom function used when sorting column, i.e. you might want to sort a value as a number but display (render) it as a string                                                                                                                                                     | (OPTIONAL) |
 | search     | function(row) | custom function used when searching column, i.e similar to render, you might want to match on something else than the raw data. If no search function is defined, generic table will look for a value function and if no value function is defined table will use raw data value. | (OPTIONAL) |
-| export     | function(row) | feature not available yet...                                                                                                                                                                                                                                                      | (OPTIONAL) |
+| export     | function(row) | custom function used when column is exported, i.e. you might want it to be displayed differently when exported to CSV                                                                                                                                                                                                                                                     | (OPTIONAL) |
 | click      | function(row) | execute function when column cell is clicked                                                                                                                                                                                                                                      | (OPTIONAL) |
 | expand     | boolean       | if true row will expand and show a custom component passed using `gtRowComponent` (false by default)                                                                                                                                                                                | (OPTIONAL) |
 
