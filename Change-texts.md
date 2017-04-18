@@ -1,6 +1,4 @@
-## Texts
-
-Override texts by passing a new object using `gtTexts` attribute.
+Override texts by passing a new object using `gtTexts` input.
 
 **Available texts:**
 
