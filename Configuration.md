@@ -1,5 +1,3 @@
-## Configuration
-
 In order for generic tables to render the data in a table, we need to create a configuration object like this:
 ```JSON
 config = {
