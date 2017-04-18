@@ -1,11 +1,11 @@
 ## Configuration
 
 In order for generic tables to render the data in a table, we need to create a configuration object like this:
-```TypeScript
+```JSON
 config = {
-  settings:[],
-  fields:[],
-  data:[]
+  "settings":[],
+  "fields":[],
+  "data":[]
 }
 ```
 
@@ -25,13 +25,16 @@ Each column must have it's own settings object that can have the following prope
 
 **Usage:**
 
-```TypeScript
+```JSON
 [{
-    objectKey:"first_column"
+    "objectKey":"first_column",
+    "sort":"asc"
   }, {
-    objectKey:"second_column"
+    "objectKey":"second_column",
+    "sort":"enable"
   }, {
-  objectKey:"third_column"
+    "objectKey":"third_column",
+    "sort":"disable"
 }]
 ```
 
@@ -55,30 +58,30 @@ Each column must also have it's own field definition object that can have the fo
 
 **Usage:**
 
-```TypeScript
+```JSON
 [{
-    objectKey:"first_column",
-    name:"First column"
+    "objectKey":"first_column",
+    "name":"First column"
   }, {
-    objectKey:"second_column",
-    name:"Second column"
+    "objectKey":"second_column",
+    "name":"Second column"
   }, {
-    objectKey:"third_column",
-    name:"Third column"
+    "objectKey":"third_column",
+    "name":"Third column"
 }]
 ```
 
 ### Data array
 The data for each row needs to be stored in an object where each key in the object should map against object keys specified in the settings and field arrays ex.
 
-```TypeScript
+```JSON
 [{
-  first_column:"first row",
-  second_column:1,
-  third_column:"third column"
+  "first_column":"first row",
+  "second_column":1,
+  "third_column":"third column"
 }, {
-  first_column:"second row",
-  second_column:2,
-  third_column:"third column"
+  "first_column":"second row",
+  "second_column":2,
+  "third_column":"third column"
 }]
 ```
