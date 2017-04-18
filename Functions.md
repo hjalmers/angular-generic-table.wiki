@@ -1,4 +1,4 @@
-## Table functions
+**Available functions**
 
 | Name            | Description                                                                                             | Usage
 |:----------------|:--------------------------------------------------------------------------------------------------------|:---------------------------------------------|
@@ -14,3 +14,19 @@
 | deselectAllRows | Deselect all rows                                                                                       | `myTable.deselectAllRows()`                  |
 | expandAllRows   | Expand all rows                                                                                         | `myTable.expandAllRows()`                    |
 | collapseAllRows | Collapse all rows                                                                                       | `myTable.collapseAllRows()`                  |
+
+### Usage
+**In template**
+```
+<button (click)="myTable.exportCSV()">Export to CSV</button>
+<generic-table #myTable ...></generic-table>
+```
+**In component**
+```
+  @ViewChild(GenericTableComponent)
+  private myTable: GenericTableComponent<any, CustomRowComponent>;
+  
+  public exportToCSV= function(){
+    this.myTable.exportCSV();
+  };
+```
