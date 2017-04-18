@@ -5,7 +5,7 @@
 | exportCSV       | See 'Export to CSV' section below                                                                       | `myTable.exportCSV('custom-file-name')`      |
 | gtApplyFilter   | Filter table data, [see example](https://hjalmers.github.io/angular-generic-table/examples)             | `myTable.gtApplyFilter(object with filters)` |
 | gtClearFilter   | Clear filters, [see example](https://hjalmers.github.io/angular-generic-table/examples)                 | `myTable.gtClearFilter()`                    |
-| gtSearch        | See 'Global table search and highlight' section below                                                   | `myTable.gtSearch(search string)`            |
+| gtSearch        | See [Global table search and highlight](https://github.com/hjalmers/angular-generic-table/wiki/Global-table-search-and-highlight) section | `myTable.gtSearch(search string)`            |
 | changeRowLength | Change number of visible rows, [see example](https://hjalmers.github.io/angular-generic-table/examples) | `myTable.changeRowLength(number of rows)`    |
 | nextPage        | Go to next page                                                                                         | `myTable.nextPage()`                         |
 | previousPage    | Go to previous                                                                                          | `myTable.previousPage()`                     |
