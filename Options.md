@@ -1,4 +1,3 @@
-## Table options
 Available options:
 
 | Name                      | Type        | Usage                                                                                         | Default |            |
