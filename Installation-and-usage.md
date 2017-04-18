@@ -2,7 +2,7 @@ Run `npm install @angular-generic-table/core --save`
 
 Include generic table module in your project, for example if you want to add it to your app module:
 
-**App Module**
+### App Module
 ```TypeScript
 import { BrowserModule } from '@angular/platform-browser';
 import { AppComponent } from './app.component';
@@ -22,9 +22,9 @@ import { GenericTableModule } from '@angular-generic-table/core';
 export class AppModule { }
 ```
 
-Configure the table in your component, in this case we're adding a basic example with static data to a component called AppComponent.
+Configure the table in your component, in this case we're adding a basic example with static data to a component called AppComponent. 
 
-**App Component**
+### App Component
 ```TypeScript
 import { Component } from '@angular/core';
 import { GtConfig } from '@angular-generic-table/core';
@@ -115,8 +115,13 @@ export class AppComponent {
 }
 ```
 
-**App Component html**
+### App Component html
 ```Html
 <generic-table [gtSettings]="configObject.settings" [gtFields]="configObject.fields" [gtData]="configObject.data"></generic-table>
 ```
+
+
+### Need more?
+
+Read more about configuring the table [here](https://github.com/hjalmers/angular-generic-table/wiki/Configuration).
 
