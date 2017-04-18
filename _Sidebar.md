@@ -3,7 +3,10 @@
 3. [Inputs](https://github.com/hjalmers/angular-generic-table/wiki/Inputs)
 3. [Options](https://github.com/hjalmers/angular-generic-table/wiki/Options)
 4. [Change texts](https://github.com/hjalmers/angular-generic-table/wiki/Change-texts)
+5. [Functions](https://github.com/hjalmers/angular-generic-table/wiki/Functions)
+6. [Events](https://github.com/hjalmers/angular-generic-table/wiki/Events)
 
-### Components
+
+**Components**
 1. [Pagination](https://github.com/hjalmers/angular-generic-table/wiki/Pagination)
 2. [Table info](https://github.com/hjalmers/angular-generic-table/wiki/Table-info)
