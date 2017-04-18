@@ -1,4 +1,4 @@
-To render the data in a table, we need to create a configuration object like this, were `rowData `is our interface for the data available in our row.
+To render the data in a table, we need to create a configuration object like this, were `rowData `is our interface for our row.
 
 ```Typescript
 config: GtConfig<rowData> = {
