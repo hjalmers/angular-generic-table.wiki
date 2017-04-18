@@ -1,0 +1,84 @@
+## Configuration
+
+In order for generic tables to render the data in a table, we need to create a configuration object like this:
+```TypeScript
+config = {
+  settings:[],
+  fields:[],
+  data:[]
+}
+```
+
+### Settings array
+Each column must have it's own settings object that can have the following properties:
+
+| Key         | Type    | Usage                                                                                             | Default        |            |
+|:------------|:--------|:--------------------------------------------------------------------------------------------------|:---------------|:-----------|
+| objectKey   | string  | unique identifier for column, used for data mapping                                               |                |            |
+| visible     | boolean | should column be visible                                                                          | true           | (OPTIONAL) |
+| enabled     | boolean | should column be enabled, if not enabled a user shouldn't be able to toggle visibility for column | true           | (OPTIONAL) |
+| sort        | string  | "enable", "asc" or "desc" use "disable" to disable sorting                                        | 'enable'       | (OPTIONAL) |
+| sortOrder   | number  | initial sort order                                                                                | order in array | (OPTIONAL) |
+| columnOrder | number  | initial column order                                                                              | order in array | (OPTIONAL) |
+| export      | boolean | should column be included when exporting to CSV                                                   | true           | (OPTIONAL) |
+| search      | boolean | should column be included when using global search                                                | true           | (OPTIONAL) |
+
+**Usage:**
+
+```TypeScript
+[{
+    objectKey:"first_column"
+  }, {
+    objectKey:"second_column"
+  }, {
+  objectKey:"third_column"
+}]
+```
+
+### Fields array
+Each column must also have it's own field definition object that can have the following properties:
+
+
+| Key        | Type          | Usage                                                                                                                                                                                                                                                                             |            |
+|:-----------|:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------|
+| name       | string        | heading for column                                                                                                                                                                                                                                                                |            |
+| objectKey  | string        | unique identifier for column, used for data mapping                                                                                                                                                                                                                               |            |
+| classNames | string        | class names to be applied to column                                                                                                                                                                                                                                               | (OPTIONAL) |
+| render     | function(row) | custom function for data presentation, ex. display 1480579417501 as 2016-12-01 09:03:37                                                                                                                                                                                           | (OPTIONAL) |
+| value      | function(row) | custom function for data manipulation/creation ex. combine first name and last name into a new column                                                                                                                                                                             | (OPTIONAL) |
+| sort       | function(row) | custom function used when sorting column, i.e. you might want to sort a value as a number but display (render) it as a string                                                                                                                                                     | (OPTIONAL) |
+| search     | function(row) | custom function used when searching column, i.e similar to render, you might want to match on something else than the raw data. If no search function is defined, generic table will look for a value function and if no value function is defined table will use raw data value. | (OPTIONAL) |
+| export     | function(row) | feature not available yet...                                                                                                                                                                                                                                                      | (OPTIONAL) |
+| click      | function(row) | execute function when column cell is clicked                                                                                                                                                                                                                                      | (OPTIONAL) |
+| expand     | boolean       | if true row will expand and show a custom component passed using `gtRowComponent` (false by default)                                                                                                                                                                                | (OPTIONAL) |
+
+
+**Usage:**
+
+```TypeScript
+[{
+    objectKey:"first_column",
+    name:"First column"
+  }, {
+    objectKey:"second_column",
+    name:"Second column"
+  }, {
+    objectKey:"third_column",
+    name:"Third column"
+}]
+```
+
+### Data array
+The data for each row needs to be stored in an object where each key in the object should map against object keys specified in the settings and field arrays ex.
+
+```TypeScript
+[{
+  first_column:"first row",
+  second_column:1,
+  third_column:"third column"
+}, {
+  first_column:"second row",
+  second_column:2,
+  third_column:"third column"
+}]
+```
