@@ -1,0 +1,18 @@
+## Table attributes/inputs
+To pass data, settings and configuration to the table using the following inputs:
+
+| Attribute         | Type      | Usage                                                                                  |            |
+|:------------------|:----------|:---------------------------------------------------------------------------------------|:-----------|
+| gtSettings        | array     | used for passing settings                                                              |            |
+| gtFields          | array     | used for passing field definitions                                                     |            |
+| gtData            | array     | used for passing data                                                                  |            |
+| gtClasses         | string    | used for adding classes to table element                                               | (OPTIONAL) |
+| gtTexts           | object    | use to override default texts                                                          | (OPTIONAL) |
+| gtOptions         | object    | use to override default table options (see available options below)                    | (OPTIONAL) |
+| gtInfo            | object    | used for passing record info to table (lazy loading only)                              | (OPTIONAL) |
+| gtRowComponent    | component | used for passing expanding row component to table                                      | (OPTIONAL) |
+
+**Usage:**
+```Html
+<generic-table [gtClasses]="'table-hover'" [gtSettings]="configObject.settings" [gtFields]="configObject.fields" [(gtData)]="configObject.data" [gtRowComponent]="expandedRow" [gtOptions]="{lazyLoad:true}"></generic-table>
+```
