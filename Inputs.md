@@ -1,4 +1,4 @@
-To pass data, settings and configuration to the table using the following inputs:
+Pass data, settings and configuration to the table and override default values using the following inputs:
 
 | Attribute         | Type      | Usage                                                                                  |            |
 |:------------------|:----------|:---------------------------------------------------------------------------------------|:-----------|
