@@ -17,12 +17,12 @@
 
 ### Usage
 **In template**
-```
+```html
 <button (click)="myTable.exportCSV()">Export to CSV</button>
 <generic-table #myTable ...></generic-table>
 ```
 **In component**
-```
+```Typescript
   @ViewChild(GenericTableComponent)
   private myTable: GenericTableComponent<any, CustomRowComponent>;
   
