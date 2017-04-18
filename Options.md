@@ -14,7 +14,7 @@ Available options:
 
 
 
-**Usage:**
+### Usage
 ```Html
 <generic-table ... [gtOptions]="{lazy:true, cache: true}"></generic-table>
 ```
