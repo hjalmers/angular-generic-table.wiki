@@ -22,18 +22,18 @@ import { GenericTableModule } from '@angular-generic-table/core';
 export class AppModule { }
 ```
 
-Configure the table in your component, in this case we're adding a basic example with static data to a component called StaticComponent.
+Configure the table in your component, in this case we're adding a basic example with static data to a component called AppComponent.
 
-**Static Component**
+**App Component**
 ```TypeScript
 import { Component } from '@angular/core';
 import { GtConfig } from '@angular-generic-table/core';
 
 @Component({
-  selector: 'app-static',
-  templateUrl: './static.component.html'
+  selector: 'app-component',
+  templateUrl: './app.component.html'
 })
-export class StaticComponent {
+export class AppComponent {
 
   public configObject: GtConfig<any>;
   
@@ -115,7 +115,7 @@ export class StaticComponent {
 }
 ```
 
-**Usage**
+**App Component html**
 ```Html
 <generic-table [gtSettings]="configObject.settings" [gtFields]="configObject.fields" [gtData]="configObject.data"></generic-table>
 ```
