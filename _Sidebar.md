@@ -6,3 +6,4 @@
 
 ### Components
 1. [Pagination](https://github.com/hjalmers/angular-generic-table/wiki/Pagination)
+2. [Table info](https://github.com/hjalmers/angular-generic-table/wiki/Table-info)
