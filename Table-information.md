@@ -1,0 +1,33 @@
+## Table information
+
+Display information about your table, ie. number of records, filtered records, record length etc. 
+
+**Usage:**
+
+```Html
+<gt-table-info [genericTable]="myTable"></gt-table-info>
+```
+
+**Options:**
+
+| Attribute         | Type           | Usage                                                                                                    |            |
+|:------------------|:---------------|:---------------------------------------------------------------------------------------------------------|:-----------|
+| genericTable      | table instance | used for linking table info component to table                                                           |            |
+| customText        | string         | override default text provided by generic table component, useful when you want to split up the display  | (OPTIONAL) |
+
+Available information:
+Use the key in the text passed, either to the table component using `gtTexts` attribute or to the individual table info component using `customText` attribute.
+Ex. `Showing #recordFrom to #recordTo.` will be rendered as `Showing 1 to 10.`
+
+| Name               | Key                 | Description                                                                 |
+|:-------------------|:--------------------|:----------------------------------------------------------------------------|
+| pageCurrent        | #pageCurrent        | Displays current page number                                                |
+| pageNext           | #pageNext           | Displays next page number                                                   |
+| pagePrevious       | #pagePrevious       | Displays previous page number                                               |
+| pageTotal          | #pageTotal          | Displays total number of pages                                              |
+| recordFrom         | #recordFrom         | Displays visible record number from                                         |
+| recordTo           | #recordTo           | Displays visible record number to                                           |
+| recordLength       | #recordLength       | Displays number of records shown                                            |
+| recordsAll         | #recordsAll         | Displays total number of records                                            |
+| recordsAfterFilter | #recordsAfterFilter | Displays total number of records after filters have been applied            |
+| recordsAfterSearch | #recordsAfterSearch | Displays total number of records after filters and search have been applied |
