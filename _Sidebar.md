@@ -8,6 +8,7 @@
 7. [Events](https://github.com/hjalmers/angular-generic-table/wiki/Events)
 8. [Pagination](https://github.com/hjalmers/angular-generic-table/wiki/Pagination)
 9. [Table info](https://github.com/hjalmers/angular-generic-table/wiki/Table-info)
+9. [Control columns](https://github.com/hjalmers/angular-generic-table/wiki/Control-columns)
 
 ### Column settings
 1. [Installation and usage](https://github.com/hjalmers/angular-generic-table/wiki/Installation-and-basic-usage)
