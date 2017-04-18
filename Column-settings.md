@@ -33,8 +33,7 @@ Let's use the `ColumnSettingsComponent `in our `AppComponent` (we only need to a
 ```Html
   <button class="btn-link" (click)="columnSettings.toggleColumnSettings()"> {{columnSettings.active ? 'Hide column settings':'Show column settings'}}</button>
   <gt-column-settings [genericTable]="myTable" #columnSettings [gtColumnItem]="gtColumnItem">
-   <generic-table [gtSettings]="configObject.settings" [gtFields]="configObject.fields" [gtData]="configObject.data">
-   </generic-table>
+   <generic-table [gtSettings]="configObject.settings" [gtFields]="configObject.fields" [gtData]="configObject.data"></generic-table>
   </gt-column-settings>
 
 ```
