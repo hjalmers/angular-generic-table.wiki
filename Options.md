@@ -11,6 +11,7 @@ Available options:
 | rowSelection              | boolean     | enable row selection (on row click), emits select/deselect event with currently selected rows | false   | (OPTIONAL) |
 | rowSelectionAllowMultiple | boolean     | enable multiple rows to be selected                                                           | true    | (OPTIONAL) |
 | rowExpandAllowMultiple    | boolean     | enable multiple rows to be expanded                                                           | true    | (OPTIONAL) |
+| numberOfRows| number | set default value for number of rows to be displayed when table is initiated                                                           | 10 | (OPTIONAL) |
 
 
 
