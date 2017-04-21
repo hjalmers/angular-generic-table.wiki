@@ -37,3 +37,16 @@ Let's use the `ColumnSettingsComponent `in our `AppComponent` by wrapping the ta
   </gt-column-settings>
 
 ```
+
+### Add styles
+Make sure to add either the scss or precompiled to you app ex.
+
+```Scss
+@import "~@angular-generic-table/column-settings/scss/column-settings";
+```
+
+or include the css 
+
+```html
+<link type="texts/css" rel="stylesheet" href="./node_modules/@angular-generic-table/column-settings/css/column-settings.min.css">
+```
