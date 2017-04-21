@@ -120,7 +120,18 @@ export class AppComponent {
 <generic-table [gtSettings]="configObject.settings" [gtFields]="configObject.fields" [gtData]="configObject.data"></generic-table>
 ```
 
+### Add styles
+If you want basic styles for sorting etc. make sure to add either the scss or precompiled to you app ex.
 
+```Scss
+@import "~@angular-generic-table/core/scss/generic-table";
+```
+
+or include the css 
+
+```html
+<link type="texts/css" rel="stylesheet" href="./node_modules/@angular-generic-table/core/css/generic-table.min.css">
+```
 ### Need more?
 
 Read more about configuring the table [here](https://github.com/hjalmers/angular-generic-table/wiki/Configuration).
