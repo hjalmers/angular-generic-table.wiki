@@ -121,7 +121,7 @@ export class AppComponent {
 ```
 
 ### Add styles
-If you want basic styles for sorting etc. make sure to add either the scss or precompiled to you app ex.
+If you want basic styles for sorting etc. make sure to add either the scss or precompiled css to you app ex.
 
 ```Scss
 @import "~@angular-generic-table/core/scss/generic-table";
