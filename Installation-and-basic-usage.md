@@ -39,7 +39,7 @@ Let's use the `ColumnSettingsComponent `in our `AppComponent` by wrapping the ta
 ```
 
 ### Add styles
-Make sure to add either the scss or precompiled to you app ex.
+Make sure to add either the scss or precompiled css to you app ex.
 
 ```Scss
 @import "~@angular-generic-table/column-settings/scss/column-settings";
