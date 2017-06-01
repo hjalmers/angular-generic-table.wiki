@@ -16,7 +16,8 @@ Contains the core features you'd expect from a table component such as sorting, 
 7. [Events](https://github.com/hjalmers/angular-generic-table/wiki/Events)
 8. [Pagination](https://github.com/hjalmers/angular-generic-table/wiki/Pagination)
 9. [Table info](https://github.com/hjalmers/angular-generic-table/wiki/Table-info)
-9. [Control columns](https://github.com/hjalmers/angular-generic-table/wiki/Control-columns)
+10. [Control columns](https://github.com/hjalmers/angular-generic-table/wiki/Control-columns)
+11. [Inline editing](https://github.com/hjalmers/angular-generic-table/wiki/Inline-editing)
 
 ### Column settings
 A simple yet powerful component which lets users decide which columns to display and in what order.
