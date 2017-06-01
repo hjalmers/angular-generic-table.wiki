@@ -23,7 +23,7 @@ The table emits events using `gtEvent`, the events are passed in an object which
 | gt-row-collapse       | when row is collapsed                                  | row state ex. {changedRow: row object, expandedRows: array with expanded rows}     |
 | gt-row-expand-all     | expandAllRows function                                 | row state ex. {changedRow: row object, expandedRows: array with expanded rows}     |
 | gt-row-collapse-all   | collapseAllRows function                               | row state ex. {changedRow: row object, expandedRows: array with expanded rows}     |
-
+| gt-row-updated   | row object has been updated, e.g. using inline edit                               | changed row together with new, old and original value ex. {newValue: row object, oldValue: row object, originalValue: row object }     |
 
 ### Usage
 
