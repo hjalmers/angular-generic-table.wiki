@@ -54,6 +54,7 @@ Each column must also have it's own field definition object that can have the fo
 | export     | function(row) | custom function used when column is exported, i.e. you might want it to be displayed differently when exported to CSV                                                                                                                                                                                                                                                     | (OPTIONAL) |
 | click      | function(row) | execute function when column cell is clicked                                                                                                                                                                                                                                      | (OPTIONAL) |
 | expand     | boolean       | if true row will expand and show a custom component passed using `gtRowComponent` (false by default)                                                                                                                                                                                | (OPTIONAL) |
+| inlineEdit | boolean or array      | if true table cell will be editable using input field, if array values will be presented in dropdown                                                                                                                                                                                | (OPTIONAL) |
 
 
 **Usage:**
