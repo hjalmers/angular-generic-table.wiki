@@ -1,5 +1,11 @@
 Welcome to the angular-generic-table wiki!
 
+**For a demo please check:**
+
+[Examples](https://hjalmers.github.io/angular-generic-table/start)
+or
+[Plunker](https://embed.plnkr.co/mlP0NaAZ89KXzkxfl36G/)
+
 @angular-generic-table currently features two modules:
 
 `core` and `column-settings`.
