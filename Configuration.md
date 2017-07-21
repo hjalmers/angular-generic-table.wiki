@@ -87,5 +87,38 @@ The data for each row needs to be stored in an object where each key in the obje
 }]
 ```
 
+### Totals array
+It's optional to provide an array for totals.
+
+
+| Key        | Type          | Usage                                                                                                                                                                                                                                                                             |            |
+|:-----------|:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------|
+| name       | string        | heading for row                                                                                                                                                                                                                                                                |            |
+| position   | 'header' or 'footer'| place in header or footer of table, header is default                                                                                                                                                                                                                              | (OPTIONAL) |
+| update     | boolean       | should value update when data is filtered/sorted, by default it's updated                                                                                                                                                                                                                                            | (OPTIONAL) |
+| fields     | object        | object with key and value pairs, key should be object key of the field/column the value is connected to. The value could be either static or created on the fly using a function. The whole data array is passed to the function together with the object key for the specific column. See basic usage below.                                                                                                                                                                                            |            |
+
+
+The example below uses map and reduce to sum all sales values within the data array, but feel free to write your own custom function to do whatever you like or pass a static value or string like the second key 'revenue', which uses a static string.
+
+**Usage:**
+
+```JS
+[{
+    name: 'Total',
+    fields: {
+        sales: (rows, objectKey) => {
+            return rows
+                .map(row => parseFloat(row[objectKey]))
+                .reduce((sum, value) => {
+                    return (isNaN(sum) ? 0 : sum) + (isNaN(value) ? 0 : value)
+                }).toFixed(2)
+        },
+        revenue: '100 000,00'
+    }
+}]
+```
+
+
 ### Pass config using inputs
 Read more about available inputs [here](https://github.com/hjalmers/angular-generic-table/wiki/Inputs)
