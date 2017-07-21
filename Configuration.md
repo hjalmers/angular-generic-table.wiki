@@ -88,7 +88,7 @@ The data for each row needs to be stored in an object where each key in the obje
 ```
 
 ### Totals array
-It's optional to provide an array for totals.
+Pass an array with totals, each object in the array represents a row which could be either total, average etc. Note that it's optional to use gtTotals.
 
 
 | Key        | Type          | Usage                                                                                                                                                                                                                                                                             |            |
