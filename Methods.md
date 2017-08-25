@@ -12,8 +12,13 @@
 | goToPage        | Go to specific page (pass page number)                                                                  | `myTable.goToPage()`                         |
 | selectAllRows   | Select all rows                                                                                         | `myTable.selectAllRows()`                    |
 | deselectAllRows | Deselect all rows                                                                                       | `myTable.deselectAllRows()`                  |
+| isRowSelected   | Check if row is selected                                                                                    | `myTable.isRowSelected(row)`                 |
 | expandAllRows   | Expand all rows                                                                                         | `myTable.expandAllRows()`                    |
 | collapseAllRows | Collapse all rows                                                                                       | `myTable.collapseAllRows()`                  |
+| inlineEditUpdate| Update rows with pending inline edits                                                                                    | `myTable.inlineEditUpdate()`                         |
+| inlineEditCancel| Cancel and reset pending inline edits                                                                                    | `myTable.inlineEditCancel()`                         |
+| hasEdits        | Check if table has pending inline edits                                                                                    | `myTable.hasEdits()`                         |
+| removeRow       | Remove/delete row from table                                                                                    | `myTable.removeRow(row)`                     |
 
 ### Usage
 **In template**
