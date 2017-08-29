@@ -4,6 +4,7 @@ To render the data in a table, we need to create a configuration object like thi
 config: GtConfig<rowData> = {
   "settings":[], // An array of settings
   "fields":[], // An array of fields
+  "totals":[], // An array of rows used for totals (OPTIONAL)
   "data":[] // An array with row data
 }
 ```
@@ -46,7 +47,9 @@ Each column must also have it's own field definition object that can have the fo
 |:-----------|:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------|
 | name       | string        | heading for column                                                                                                                                                                                                                                                                |            |
 | objectKey  | string        | unique identifier for column, used for data mapping                                                                                                                                                                                                                               |            |
-| classNames | string        | class names to be applied to column                                                                                                                                                                                                                                               | (OPTIONAL) |
+| ~~classNames~~ | ~~string~~        | ~~class names to be applied to column~~                                                                                                                                                                                                                                               | ~~(OPTIONAL)~~ |
+| columnClass| function(row, column) or string | string containing class names for column or function that returns a string see [example](https://hjalmers.github.io/angular-generic-table/styling)                                                                                                                                                                                           | (OPTIONAL) |
+| rowClass   | function(row, column) or string | string containing class names for row or function that returns a string see [example](https://hjalmers.github.io/angular-generic-table/styling)                                                                                                                                                                                           | (OPTIONAL) |
 | render     | function(row) | custom function for data presentation, ex. display 1480579417501 as 2016-12-01 09:03:37                                                                                                                                                                                           | (OPTIONAL) |
 | value      | function(row) | custom function for data manipulation/creation ex. combine first name and last name into a new column                                                                                                                                                                             | (OPTIONAL) |
 | sort       | function(row) | custom function used when sorting column, i.e. you might want to sort a value as a number but display (render) it as a string                                                                                                                                                     | (OPTIONAL) |
