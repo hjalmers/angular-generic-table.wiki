@@ -4,7 +4,7 @@ Available options:
 |:--------------------------|:------------|:----------------------------------------------------------------------------------------------|:--------|:-----------|
 | csvDelimiter              | string      | csv delimiter when exporting to CSV file                                                      | ";"     | (OPTIONAL) |
 | stack                     | boolean     | stack columns on mobile devices and tablets, requires css (included)                          | false   | (OPTIONAL) |
-| lazyLoad                  | boolean     | should table lazy load data                                                                   | false   | (OPTIONAL) |
+| lazyLoad                  | boolean     | should table lazy load data, [more on lazy loading](https://github.com/hjalmers/angular-generic-table/wiki/Lazy-loading-and-table-info)                                                                  | false   | (OPTIONAL) |
 | cache                     | boolean     | should table cache data when lazy loading                                                     | false   | (OPTIONAL) |
 | debounceTime              | number (ms) | prevent multiple server requests for data when lazy loading by setting a debounce time        | 200     | (OPTIONAL) |
 | highlightSearch           | boolean     | should table highlight matched search terms, style using .gt-highlight-search selector        | false   | (OPTIONAL) |
