@@ -2,7 +2,7 @@
 
 | Name            | Description                                                                                             | Usage
 |:----------------|:--------------------------------------------------------------------------------------------------------|:---------------------------------------------|
-| exportCSV       | See [Export to CSV](https://github.com/hjalmers/angular-generic-table/wiki/Export-to-csv) section                                                                       | `myTable.exportCSV('custom-file-name')`      |
+| exportCSV       | See [Export to CSV](https://github.com/hjalmers/angular-generic-table/wiki/Export-to-csv) section                                                                       | `myTable.exportCSV('custom-file-name', true)`      |
 | gtApplyFilter   | Filter table data, [see example](https://hjalmers.github.io/angular-generic-table/advanced)             | `myTable.gtApplyFilter(object with filters)` |
 | gtClearFilter   | Clear filters, [see example](https://hjalmers.github.io/angular-generic-table/advanced)                 | `myTable.gtClearFilter()`                    |
 | gtSearch        | See [Global table search and highlight](https://github.com/hjalmers/angular-generic-table/wiki/Global-table-search-and-highlight) section | `myTable.gtSearch(search string)`            |
