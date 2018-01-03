@@ -11,8 +11,10 @@ Available options:
 | rowSelection              | boolean     | enable row selection (on row click), emits select/deselect event with currently selected rows | false   | (OPTIONAL) |
 | rowSelectionAllowMultiple | boolean     | enable multiple rows to be selected                                                           | true    | (OPTIONAL) |
 | rowExpandAllowMultiple    | boolean     | enable multiple rows to be expanded                                                           | true    | (OPTIONAL) |
+| rowSelectionInitialState    | boolean or function    | set initial state for selected rows, `true` will select all rows by default. Use function to select rows that match a certain criteria, [see example](https://hjalmers.github.io/angular-generic-table/row-selection).                                                           | false    | (OPTIONAL) |
+| rowExpandInitialState    | boolean or function    | set initial state for expanded rows, `true` will expand all rows by default. Use function to expand rows that match a certain criteria, [see select example](https://hjalmers.github.io/angular-generic-table/row-selection) (expand works in the same way as select).                                                           | false    | (OPTIONAL) |
 | numberOfRows| number | set default value for number of rows to be displayed when table is initiated, set to 0 to display all by default.                                                           | 10 | (OPTIONAL) |
-
+| reportColumnWidth | boolean | needs to be set to `true` for the drilldown component to work, stores column width for each column on the `columnWidth` object that can be accessed through the component.                                                        | false | (OPTIONAL) |
 
 
 ### Usage
