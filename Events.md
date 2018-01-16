@@ -1,11 +1,12 @@
-The table emits events using `gtEvent`, the events are passed in an object which looks like this:
+The table and the column-settings component emits events using `gtEvent`, the events are passed in an object which looks like this:
 ```JSON
 {
   "name":"gt-sorting-applied",
   "value": "passed data..."
 }
 ```
-**Currently the table emits the following events:**
+## Table events
+Currently the table emits the following events:
 
 | Name                  | Trigger                                                | Data passed with event                                                             |
 |:----------------------|:-------------------------------------------------------|:-----------------------------------------------------------------------------------|
@@ -39,4 +40,18 @@ public trigger = function($event){
             break;
     }
   };
+```
+
+## Column settings events
+Currently gt-column-settings emits the following events:
+
+| Name                  | Trigger                                                | Data passed with event                                                             |
+|:----------------------|:-------------------------------------------------------|:-----------------------------------------------------------------------------------|
+| gt-column-order-change    | order changed                                      | new settings object                       |
+| gt-column-visibility-change    | column visibility changed                     | column that changed together with new settings object                       |
+
+### Usage
+
+```Html
+<gt-column-settings ... (gtEvent)="trigger($event)"></generic-table>
 ```
