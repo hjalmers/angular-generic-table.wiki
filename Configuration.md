@@ -23,6 +23,7 @@ Each column must have it's own settings object that can have the following prope
 | columnOrder | number  | initial column order                                                                              | order in array | (OPTIONAL) |
 | export      | boolean | should column be included when exporting to CSV                                                   | true           | (OPTIONAL) |
 | search      | boolean | should column be included when using global search                                                | true           | (OPTIONAL) |
+| lockSettings   | boolean | should column settings be locked for editing (hidden i columns settings component etc.)            | false           | (OPTIONAL) |
 
 **Usage:**
 
