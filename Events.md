@@ -16,6 +16,7 @@ Currently the table emits the following events:
 | gt-page-changed-lazy  | page changed and no data exits for new page            | current state ex. {pageCurrent: current page, recordLength: current record length} |
 | gt-info               | table info has changed (not emitted when lazy loading) | current state ex. {pageCurrent: current page, recordLength: current record length} |
 | gt-exported-csv       | table has exported data to csv file                    | file name                                                                          |
+| gt-row-click         | row click (not emitted when row selection is turned on) | clicked row and mouse event ex. {row: row object, $event: mouse event} |
 | gt-row-select         | row selected (on row clicked)                          | row selection ex. {changedRow: row object, selectedRows: array with selected rows} |
 | gt-row-deselect       | row deselected (on row clicked)                        | row selection ex. {changedRow: row object, selectedRows: array with selected rows} |
 | gt-row-select-all     | selectAllRows function                                 | row selection ex. {changedRow: 'all', selectedRows: array with selected rows}      |
