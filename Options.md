@@ -8,6 +8,7 @@ Available options:
 | cache                     | boolean     | should table cache data when lazy loading                                                     | false   | (OPTIONAL) |
 | debounceTime              | number (ms) | prevent multiple server requests for data when lazy loading by setting a debounce time        | 200     | (OPTIONAL) |
 | highlightSearch           | boolean     | should table highlight matched search terms, style using .gt-highlight-search selector        | false   | (OPTIONAL) |
+| rowIndex              | string     | column object key containing unique row id that will be used instead of auto generated one | auto   | (OPTIONAL) |
 | rowSelection              | boolean     | enable row selection (on row click), emits select/deselect event with currently selected rows | false   | (OPTIONAL) |
 | rowSelectionAllowMultiple | boolean     | enable multiple rows to be selected                                                           | true    | (OPTIONAL) |
 | rowExpandAllowMultiple    | boolean     | enable multiple rows to be expanded                                                           | true    | (OPTIONAL) |
