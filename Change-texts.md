@@ -15,7 +15,7 @@ Override texts by passing a new object using `gtTexts` input.
 | sortLabel               | Text for sort label shown when tables columns are stacked                              | Sort:                                                                                                           |
 | paginateNext            | Text used by screen readers for going to next page                                     | Next page                                                                                                       |
 | paginatePrevious        | Text used by screen readers for going to previous page                                 | Previous page                                                                                                   |
-
+| inlineEditEdited        | Text that appears when cell value has changed using inline edit | Press enter to save                                                                                                   |
 
 **Usage:**
 
