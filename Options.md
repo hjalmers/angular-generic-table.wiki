@@ -17,6 +17,7 @@ Available options:
 | rowExpandInitialComponent| object   | pass component and data (optional) for `rowExpandInitialState`  eg.  `{ component: CustomRowComponent, data: (row) => row.drilldown }` | | (OPTIONAL) |
 | numberOfRows| number | set default value for number of rows to be displayed when table is initiated, set to 0 to display all by default.                                                           | 10 | (OPTIONAL) |
 | reportColumnWidth | boolean | needs to be set to `true` for the drilldown component to work, stores column width for each column on the `columnWidth` object that can be accessed through the component.                                                        | false | (OPTIONAL) |
+| allowUnsorted | boolean | set to `false` to change sort from `asc` => `desc` => `unsorted` => `asc` to `asc` => `desc` => `asc`.| true | (OPTIONAL) |
 
 
 ### Usage
